@@ -1,0 +1,25 @@
+{
+  "name": "harita-yonetim-sistemi",
+  "version": "0.1.0",
+  "description": "Excel tabanlı harita operasyonel izleme sistemi",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^4.2.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.3.9",
+    "eslint": "^8.45.0",
+    "eslint-plugin-react": "^7.32.2"
+  }
+}
